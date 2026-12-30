@@ -1,65 +1,73 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Matthew-mina-moussa/Matthew-mina-moussa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
-
-<h3 align="center">
-  Welcome to Matthew Mina's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Full-stack%20web%20developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
-</p> 
-
-- 🏢 I'm a Software Engineer and Technical Community Manager at Almadrsa
-- 👨‍💻 As a CS student, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with JavaScript, ReactJS, and NodeJS, or anything related to web development.
-- ⚡ Fun Fact: I'm a tea enthusiast and my perfect day would start and end with a cup of tea.
-
-
-### Connect with Me :
-
-<a href="" target="_blank"><img src="https://img.shields.io/badge/-Matthew%20Mina"/></a>
-<a href="https://www.instagram.com/matio_mina/" target="_blank"><img src="https://emojipedia.org/camera"/></a>
-
-<a href="https://www.buymeacoffee.com/yousefdergham" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/lato-orange.png" alt="Buy Me A Coffee" style="height: 50px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
-
-### 🛠 &nbsp;Tech Stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React.js](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js&logoColor=339933)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Sass](https://img.shields.io/badge/-Sass-05122A?style=flat&logo=sass)&nbsp;
-![GraphQL](https://img.shields.io/badge/-GraphQL-05122A?style=flat&logo=GraphQL)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=MongoDB)&nbsp;
-![Python](https://img.shields.io/badge/-Python%20-05122A?style=flat&logo=python)&nbsp;
-
-
-
-
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yousefdergham&show_icons=true&locale=en&layout=compact&theme=radical" alt="most used languages" />
-<br>
-<a href="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge">
+<!-- Animated Typing Header -->
+<a href="https://github.com/Matthew-Mina-Moussa">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7A7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Matthew+Mina+%F0%9F%91%8B;Cybersecurity+Specialist;Full-Stack+Web+Developer;Building+Secure+%26+Scalable+Systems" alt="Typing SVG" />
 </a>
+
+### 🔐 Securing the Web by Day | 💻 Building Scalable Applications by Night
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+I’m **Matthew Mina**, a **Computer Science Student**, **Junior Cybersecurity Specialist**, and **Full-Stack Web Developer** passionate about building robust web applications with a **security-first mindset**. I enjoy bridging the gap between software engineering and offensive/defensive security—writing clean code while understanding how systems break and how to harden them.
+
+- 🛡️ **Cybersecurity Focus:** Web Application Security, Vulnerability Assessment, Secure Coding Practices & System Hardening.
+- 🌐 **Full-Stack Development:** Designing and developing end-to-end web solutions, APIs, and database-driven architectures.
+- 🧠 **Polyglot Mindset:** Experienced across low-level systems programming, OOP, scripting, and modern web technologies.
+- 🌱 **Currently:** Diving deeper into Penetration Testing, Secure Software Architecture, and scalable backend systems.
+- 🤝 **Open to:** Collaborating on open-source projects, CTF challenges, and Full-Stack / Security internships.
+
+---
+
+### 🛠️ Tech Stack & Arsenal
+
+#### 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,js,php" alt="Programming Languages" />
+</p>
+
+#### 🌐 Full-Stack Web & Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,sass,react,nodejs,graphql,mysql,mongodb" alt="Web and Databases" />
+</p>
+
+#### 🔧 Tools & Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" alt="Tools" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Matthew-mina-moussa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Matthew's GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matthew-mina-moussa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Matthew-mina-moussa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 📫 Connect With Me
+
+<div align="center">
+  <a href="mailto:matiomina348@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Matthew-mina-moussa">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <i>"Build it strong. Test it hard. Keep learning."</i> ⚡
+</div>
